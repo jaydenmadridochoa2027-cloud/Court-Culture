@@ -1,0 +1,103 @@
+*{
+  box-sizing: border-box;
+background: #333
+}
+
+.Navbar{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  border-color: black;
+}
+
+.Navbar li{
+  display: inline-block;
+  color: black;
+}
+
+.Navbar li a{
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+}
+
+.Navbar li a:hover{
+  background-color: #555;
+}
+
+.bruno-ace-sc-regular {
+  font-family: "Bruno Ace SC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.belleza-regular {
+  font-family: "Belleza", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.major-mono-display-regular {
+  font-family: "Major Mono Display", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+h1.belleza-regular{ 
+  font-family: "Belleza", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+color: white;
+}
+
+p .major-mono-display-regular {
+  font-family: "Major Mono Display", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+}
+
+h2.bruno-ace-sc-regular {
+  font-family: "Bruno Ace SC", sans-serif;
+  font-weight: 4800;
+  font-style: normal;
+  color: white;
+}
+
+a{
+  color:white;
+}
+
+tfoot{ font-family: "Bruno Ace SC", sans-serif;
+  font-weight: 4800;
+  font-style: normal;color: white;
+
+}
+
+
+
+
+
+body{ color: white;
+
+}
+
+head{color: white;}
+
+table{ background-color: orange;
+  padding: 20px;
+  height: 400;
+}
+
+h3{ font-family: "Bruno Ace SC", sans-serif;
+  font-weight: 4800;
+  font-style: normal;color: white;
+    
+}
